@@ -14,5 +14,5 @@ Thus, no sound: all is black and white, a tram goes by, a dog barks and there ar
 
 ...or no sound: Nothing happens, sound regulates the size of the pen.
 
-## Slider Settings, changes history (as well as future/present)
+## Attribute sliders, changes history (as well as future/present)
 Say there is a `size` slider; changes the size of what you already drew (easiest with vector graphics).
